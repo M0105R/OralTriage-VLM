@@ -100,7 +100,7 @@ Outputs: `outputs/reports/results_summary.md` (one table with every experiment),
 `suspicion_review_curves.png`, per-experiment confusion matrices, and
 `outputs/reports/cv_report.json` (fold sizes, class counts, patient-overlap audit).
 
-### Project C research design
+### Research design
 
 The intended primary label set is Healthy, Variations from Normal, Oral Potentially Malignant
 Disorders (OPMD), and Oral Cancer. The project compares:
